@@ -1,0 +1,303 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Red Hat Text";
+}
+
+#container{
+    width: 100%;
+    min-height: 100vh;
+    background-color:  hsl(20, 50%, 98%);
+    padding-top: 30px;
+}
+
+#container #wrapper{
+    width: 90%;
+    min-height: 100vh;
+    margin: auto;
+    display: flex;
+}
+#container #wrapper #allProducts{
+    width: 70%;
+    min-height: 100vh;
+    margin-right: 20px;
+}
+#container #wrapper #orderProdcuts{
+    flex: 1;
+}
+
+#container #wrapper #allProducts h2{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+#container #wrapper #allProducts article{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+#container #wrapper #allProducts article aside{
+    width: 30%;
+    margin-bottom: 20px;
+}
+#container #wrapper #allProducts article aside > img{
+    width: 100%;
+    border-radius: 10px;
+}
+#container #wrapper #allProducts article aside > div p{
+    color: hsl(14, 25%, 72%);
+    margin-top: 17px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#container #wrapper #allProducts article aside > div h4{
+    color: hsl(14, 65%, 9%);
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 5px;
+}
+#container #wrapper #allProducts article aside > div li{
+    color:  hsl(14, 86%, 42%);
+    list-style-type: none;
+    font-weight: bold;
+    margin-top: 5px;
+}
+#container #wrapper #allProducts article aside > div button{
+    min-width: 150px;
+    min-height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 30px;
+    border: 1px solid hsl(14, 65%, 9%);
+    margin: -25px auto 0px auto;
+    position: relative;
+    background-color: #FFF;
+}
+#container #wrapper #allProducts article aside > div button > img{
+    margin-right: 5px;
+}
+#container #wrapper #orderProdcuts > summary{
+    background-color: #FFF;
+}
+
+#container #wrapper #orderProdcuts h2{
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 20px;
+    color: hsl(14, 86%, 42%);
+}
+#container #wrapper #orderProdcuts > summary article{
+    width: 100%;
+    min-height: 30vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+#orderProdcuts > summary > aside{
+    width: 100%;
+    padding-left: 20px;
+    display: none;
+}
+#orderProdcuts > summary > aside > div > section{
+    background-color: white;
+    width: 100%;
+    margin-bottom: 17px;
+    border-bottom: 1px solid hsl(14, 25%, 72%);
+    padding-bottom: 15px;
+}
+#orderProdcuts > summary > aside > div > section > h4{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-bottom: 8px;
+    color: hsl(14, 65%, 9%);
+}
+#orderProdcuts > summary > aside > div > section > img{
+    float: right;
+    padding: 3px;
+    border: 1px solid hsl(14, 25%, 72%);
+    border-radius: 10px;
+    cursor: pointer;
+    margin-right: 8px;
+}
+#orderProdcuts > summary > aside > div > section > #quantity{
+    color: hsl(14, 86%, 42%);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 14px;
+    margin-right: 8px;
+}
+#orderProdcuts > summary > aside > div > section > #price{
+    font-size: 15px;
+    color:  hsl(14, 25%, 72%);
+    margin-right: 5px;
+}
+#orderProdcuts > summary > aside > div > section > #price + span{
+    color:  hsl(7, 20%, 60%);
+    font-weight: bold;
+}
+
+#orderProdcuts > summary > aside > div + div > aside{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 30px;
+    color: hsl(14, 65%, 9%);
+    > li{
+        list-style-type: none;
+    }
+}
+#orderProdcuts > summary > aside > div + div > aside + p{
+    display: flex;
+    align-items: center;
+    width: 90%;
+    min-height: 30px;
+    background-color: hsl(13, 31%, 94%);
+    border-radius: 5px;
+    padding: 10px;
+    text-align: center;
+    margin-top: 20px;
+}
+#orderProdcuts > summary > aside > div + div > aside + p > img{
+    margin-right: 5px;
+}
+#orderProdcuts > summary > aside > div + div > aside + p + button{
+    width: 90%;
+    margin:20px auto;
+    min-height: 50px;
+    border-radius: 30px;
+    background-color: hsl(14, 86%, 42%);
+    border: none;
+    cursor: pointer;
+    color: #FFF;
+}
+#controlQuantityContainer{
+    width: 150px;
+    min-height: 40px;
+    display: none;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 8px;
+    border-radius: 30px;
+    margin: -40px auto 0px auto;
+    position: relative;
+    background-color: #FFF;
+    background-color: hsl(14, 86%, 42%);
+    color: white;
+}
+#controlQuantityContainer >img{
+    padding: 5px;
+    border: 1px solid white;
+    border-radius: 10px;
+} 
+
+
+#orderConfirmContainer{
+    width: 100%;
+    min-height: 100vh;
+    position: absolute;
+    z-index: 2;
+    display: none;
+    align-items: center;
+    justify-content: center;
+}
+#orderConfirmContainer > section{
+    width: 33%;
+    min-height: 30vh;
+    background-color:  hsl(20, 50%, 98%);
+    border-radius: 9px;
+    padding: 20px;
+}
+#orderConfirmContainer > section > h2{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: hsl(14, 65%, 9%);
+    margin-top: 20px;
+}
+
+#orderConfirmContainer > section > p{
+    margin-top: 3px;
+    color: hsl(14, 25%, 72%);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#orderConfirmContainer > section > div{
+    width: 100%;
+    min-height: 10vh;
+    background-color: hsl(13, 31%, 94%);
+    margin-top: 20px;
+}
+#orderConfirmContainer > section > div > aside{
+    padding: 10px 15px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid hsl(14, 25%, 72%);
+}
+#orderConfirmContainer > section > div > aside > img{
+    width: 60px;
+    border-radius: 3px;
+}
+#orderConfirmContainer > section > div > aside > nav{
+    flex: 1;
+    margin-left: 10px;
+}
+#orderConfirmContainer > section > div > aside > nav h2{
+    font-family: Arial, Helvetica, sans-serif;
+    color: hsl(14, 65%, 9%);
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+#orderConfirmContainer > section > div > aside > nav > li{
+    float: right;
+    margin-top: 15px;
+    list-style-type: none;
+    font-weight: bold;
+    color: hsl(14, 65%, 9%);
+    font-family: Arial, Helvetica, sans-serif;
+}
+#orderConfirmContainer > section > div > aside > nav span{
+    color: hsl(14, 86%, 42%);
+    margin-right: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#orderConfirmContainer > section > div > aside > nav label{
+    color: hsl(14, 25%, 72%);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#orderConfirmContainer > section > summary{
+    width: 100%;
+    min-height: 50px;
+    background-color: hsl(13, 31%, 94%);
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    justify-content: space-between;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+#orderConfirmContainer > section > button{
+    width: 100%;
+    min-height: 50px;
+    border-radius: 30px;
+    cursor: pointer;
+    background-color: hsl(14, 86%, 42%);
+    border: none;
+    color: white;
+    margin-top: 30px;
+}
+@media screen and (max-width: 860px){
+    #container #wrapper{
+        flex-direction: column;
+    }
+    #allProducts > article{
+        flex-direction: column;
+    }
+    #container #wrapper #allProducts{
+        width: 100%;
+    }
+    #container #wrapper #allProducts article aside{
+        width: 100%;
+        margin-bottom: 50px;
+    }
+    #orderConfirmContainer > section{
+        width: 95%
+    } 
+}
